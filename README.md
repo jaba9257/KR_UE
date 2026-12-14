@@ -28,6 +28,6 @@
 | `KeepAnimation.cpp`, `ABP_Hero`, `ABP_Zombie` | Выбор клипов и смешивание поз в Animation Blueprint для каждого скелета |
 | `Config/DefaultGame.ini` | `DetectionRadius` и `RoarRadius` в сантиметрах |
 
-Ассеты `Content/Art/Hero` и `Content/Art/Zombie` импортированы из моделей, выданных к заданию. `Tools/make_audio.py` создаёт исходные звуки, а `Tools/import_content.py` импортирует ассеты в Unreal Editor. Для повторного импорта задайте `ASHEN_FBX_DIR` как папку с `Hero.fbx` и `Zombie.fbx` и сгенерируйте звуки командой `python Tools/make_audio.py Saved/AudioSource`.
+Ассеты `Content/Art/Hero` и `Content/Art/Zombie` импортированы из моделей, выданных к заданию. Модели, анимации, материалы, эффекты Niagara и звуки сохранены в `Content`.
 
-`Tools/build_castle.py` собирает исходную сцену и экспортирует её в FBX. `Tools/import_castle_fx.py` импортирует замок, подключает материалы к модели и создаёт эффекты Niagara. Текстуры камня распространяются по CC0. [Кладка Stone Brick Wall 001](https://polyhaven.com/a/stone_brick_wall_001), [пол Stone Floor](https://polyhaven.com/a/stone_floor).
+Исходная сцена замка хранится в `SourceArt/AshenKeep.blend`. Текстуры камня распространяются по CC0. [Кладка Stone Brick Wall 001](https://polyhaven.com/a/stone_brick_wall_001), [пол Stone Floor](https://polyhaven.com/a/stone_floor).
